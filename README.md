@@ -4,7 +4,6 @@ Welcome to my GitHub profile! I'm passionate about [your interests, e.g., softwa
 
 ## 🚀 About Me
 
-- 🔭 I’m currently working on **Student Management System** - a Java-based application for managing student records.
 - 🌱 I’m currently learning [technologies you're learning, e.g., advanced Java, web development].
 - 👯 I’m looking to collaborate on [projects you're interested in].
 - 🤔 I’m looking for help with [areas you need help].
